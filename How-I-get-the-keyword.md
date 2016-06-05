@@ -339,7 +339,7 @@ Then I take the keywords from `emoji-lists` and merge with `twemoji-js-v2-unicod
 
 Resulting in this `TwemojiJS::MAP` constant:
 
-```
+```ruby
 class TwemojiJS
   MAP = {
     ":mahjong:" => "1f004",
