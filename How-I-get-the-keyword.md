@@ -1,6 +1,6 @@
 I grab the [Twemoji.js V2 preview](http://twitter.github.io/twemoji/2/test/preview.html) html.
 
-And parse all unicode out of `img` tags:
+And parse all unicode out of `img` tags (the `alt` attribute):
 
 ```html
 <img draggable="false" class="emoji" alt="🀄" src="https://twemoji.maxcdn.com/2/72x72/1f004.png">
