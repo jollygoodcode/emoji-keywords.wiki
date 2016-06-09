@@ -34,14 +34,10 @@ end
 
 # frozen_string_literal: true
 
-require "logger"
 require_relative "./slack"
-
-logger = Logger.new("sent.log")
 
 IO.readlines("twemoji-js-v2-unicodes").each_with_index do |line, index|
   cleaned = line.chomp.gsub(?", "")
-  logger.info %(Index: #{index}: Post "#{cleaned}" to Slack.)
   Slack.post(cleaned); sleep 0.3
 end
 ```
