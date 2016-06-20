@@ -32,8 +32,6 @@ class Slack
   end
 end
 
-# frozen_string_literal: true
-
 require_relative "./slack"
 
 IO.readlines("twemoji-js-v2-unicodes").each_with_index do |line, index|
@@ -110,8 +108,6 @@ There are 3 types of emoji format:
 Then I write a `ExtractEmoji` class to extract these 3 kinds of emoji keywords:
 
 ```ruby
-# frozen_string_literal: true
-
 class ExtractEmoji
   def initialize(html)
     @html = html
@@ -354,7 +350,7 @@ Then load this constant in the irb console.
 
 Because Ruby will tell you if any duplication exists.
 
-I manully fix all the duplications.
+I manually fix all the duplications.
 
 Then generate the YAML and JSON:
 
